@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impact Agency · Dein maßgeschneidertes Twenty KI-CRM</title>
+  <meta name="description" content="Schluss mit E-Mail-Chaos. Wir ersetzen unübersichtliche Excel-Listen durch ein vollintegriertes Twenty CRM mit intelligenten KI-Workflows. Bis zu 50% KMU.DIGITAL gefördert." />
+
+  <!-- Google Fonts: Instrument Serif, JetBrains Mono & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body class="bg-grid-subtle">
+
+  <!-- =========================================================================
+       1. HEADER / NAVIGATION
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo">
+        <div class="brand-glyph">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+        </div>
+        <div class="brand-name">
+          <span>Impact Agency</span>
+          <span class="agency-tag">CRM</span>
+        </div>
+      </a>
+
+      <nav class="header-nav">
+        <a href="#loesung" class="nav-link">LÖSUNG</a>
+        <span class="nav-divider">|</span>
+        <a href="#features" class="nav-link">FEATURES</a>
+        <span class="nav-divider">|</span>
+        <a href="#foerderung" class="nav-link">FÖRDERUNG</a>
+        <span class="nav-divider">|</span>
+        <a href="#preise" class="nav-link">PREISE</a>
+        <span class="nav-divider">|</span>
+        <a href="#prozess" class="nav-link">ABLAUF</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-outline btn-sm trigger-booking" id="btn-header-demo">
+          Live-Demo
+        </button>
+        <button class="btn btn-primary btn-sm btn-notched trigger-booking" id="btn-header-consult">
+          Erstgespräch buchen →
+        </button>
+        <button class="mobile-toggle" aria-label="Menü öffnen">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         2. HERO SECTION
+         ========================================================================= -->
+    <section class="hero-section">
+      <!-- 3D Three.js Horizontal Scanline Wave -->
+      <div id="hero-scanline-canvas" class="hero-scanline-canvas-container"></div>
+
+      <div class="container">
+        <div class="hero-content reveal-on-scroll">
+          <div class="section-tag">
+            <span class="section-tag-dot"></span>
+            Twenty CRM · Enterprise AI Workflows
+          </div>
+          <h1 class="heading-display hero-headline">
+            Schluss mit E-Mail-Chaos.<br />
+            <span class="text-blue">Dein maßgeschneidertes KI-CRM.</span>
+          </h1>
+          <p class="text-lead hero-subheadline">
+            Wir ersetzen unübersichtliche Excel-Listen durch ein vollintegriertes Twenty CRM. Kombiniert mit intelligenten KI-Workflows, die Anfragen automatisch erfassen, Kontakte anlegen und Angebote vorbereiten. Schlüsselfertig eingerichtet für dein Team.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg btn-notched trigger-booking" id="btn-hero-primary">
+              Erstgespräch vereinbaren →
+            </button>
+            <button class="btn btn-outline btn-lg trigger-booking" id="btn-hero-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              Live-Demo ansehen
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Twenty CRM App Window Mockup (Full Multi-View 1:1 Clickable) -->
+        <div class="hero-mockup-wrapper reveal-on-scroll">
+          <div class="app-window" id="twenty-app-window">
+            <!-- App Header / Traffic Lights & Navigation (1:1 from Screenshots 2 & 3) -->
+            <div class="app-window-header">
+              <div class="header-left-cluster">
+                <div class="traffic-lights">
+                  <div class="traffic-dot traffic-close"></div>
+                  <div class="traffic-dot traffic-min"></div>
+                  <div class="traffic-dot traffic-zoom"></div>
+                </div>
+
+                <!-- Left workspace breadcrumb & icons -->
+                <div class="app-window-left-nav">
+                  <div class="app-nav-crumb readonly-control">
+                    <span class="org-avatar-apple">
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="#111"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.64-.78 1.08-1.86.96-2.95-1 .04-2.12.67-2.78 1.45-.58.68-1.1 1.77-.96 2.83 1.12.09 2.14-.55 2.78-1.33z"/></svg>
+                    </span>
+                    <span>Apple ▾</span>
+                  </div>
+                  <div class="app-nav-icons readonly-control">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+                  </div>
+                  <div style="display: flex; align-items: center; gap: 6px;">
+                    <div id="topbar-view-badge" class="twenty-icon-badge badge-companies" style="width: 18px; height: 18px;">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg>
+                    </div>
+                    <span id="topbar-view-title" style="font-weight: 500; font-size: 0.84rem; color: var(--ink-primary);">Companies</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Centered Twenty title -->
+              <div class="twenty-center-brand">Twenty</div>
+
+              <!-- Right chrome controls -->
+              <div class="app-window-actions readonly-control">
+                <div class="btn-top-chrome readonly-control">+ New</div>
+                <div class="btn-top-chrome readonly-control" style="padding: 3px 6px;">⋮</div>
+                <span class="cmd-k-badge readonly-control">⌘K</span>
+              </div>
+            </div>
+
+            <!-- App Body / Sidebar + Multi-View Area -->
+            <div class="app-body">
+              <!-- Sidebar -->
+              <aside class="app-sidebar">
+                <!-- Sidebar Quick Actions (Screenshot 2 & 3) -->
+                <div class="sidebar-quick-pill-row readonly-control">
+                  <div class="quick-icon-group">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  </div>
+                  <div class="quick-pill-btn">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    <span>New chat</span>
+                  </div>
+                </div>
+
+                <!-- Favorites Section -->
+                <div class="sidebar-section-title">Favorites</div>
+                <ul class="sidebar-menu">
+                  <li>
+                    <a href="#" class="sidebar-item" data-view="dashboards">
+                      <span style="width: 16px; height: 16px; border-radius: 50%; background: #FEF3C7; color: #D97706; font-size: 0.68rem; font-weight: 700; display: flex; align-items: center; justify-content: center;">S</span>
+                      <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Sales Dashbo... <span style="color: var(--ink-muted); font-size: 0.72rem;">· Dashboard</span></span>
+                    </a>
+                  </li>
+                </ul>
+
+                <!-- Workspace Section (Exact 7 Twenty Categories) -->
+                <div class="sidebar-section-title">Workspace</div>
+                <ul class="sidebar-menu">
+                  <li>
+                    <a href="#" class="sidebar-item active" data-view="companies">
+                      <div class="twenty-icon-badge badge-companies">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg>
+                      </div>
+                      <span>Companies</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="sidebar-item" data-view="people">
+                      <div class="twenty-icon-badge badge-people">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                      </div>
+                      <span>People</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="sidebar-item" data-view="opportunities">
+                      <div class="twenty-icon-badge badge-opportunities">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                      </div>
+                      <span>Opportunities</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="sidebar-item" data-view="tasks">
+                      <div class="twenty-icon-badge badge-tasks">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m9 12 2 2 4-4"/></svg>
+                      </div>
+                      <span>Tasks</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="sidebar-item" data-view="notes">
+                      <div class="twenty-icon-badge badge-notes">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg>
+                      </div>
+                      <span>Notes</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="sidebar-item" data-view="dashboards">
+                      <div class="twenty-icon-badge badge-dashboards">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+                      </div>
+                      <span>Dashboards</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="sidebar-item" data-view="workflows">
+                      <div class="twenty-icon-badge badge-workflows">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                      </div>
+                      <span>Workflows</span>
+                    </a>
+                  </li>
+                </ul>
+              </aside>
+
+              <!-- Main View Container -->
+              <div class="app-main">
+                <!-- Sub-bar (View Title & Filters - Screenshot 3) -->
+                <div class="app-subbar">
+                  <div class="subbar-view-select readonly-control">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                    <span id="subbar-view-title">All Companies</span>
+                    <span class="subbar-count-badge" id="subbar-count">9</span>
+                    <span style="font-size: 0.7rem; color: var(--ink-muted);">▾</span>
+                  </div>
+                  <div class="subbar-controls readonly-control">
+                    <button class="subbar-btn readonly-control">Filter</button>
+                    <button class="subbar-btn readonly-control">Sort</button>
+                    <button class="subbar-btn readonly-control">Options</button>
+                  </div>
+                </div>
+
+                <!-- View Content Switcher Area -->
+                <div class="view-content-wrapper">
+                  <!-- Live Multi-Cursors Simulation (Only on Companies & Opportunities tabs: BOB, LISA, MARKUS) -->
+                  <div class="live-cursor cursor-lisa" id="cursor-lisa" style="transform: translate(140px, 90px);">
+                    <svg class="cursor-pointer" width="14" height="14" viewBox="0 0 14 14" style="width:14px; height:14px; display:block;"><polygon points="0 0, 14 6, 6 8, 4 14" /></svg>
+                    <span class="cursor-label">LISA</span>
+                  </div>
+                  <div class="live-cursor cursor-markus" id="cursor-markus" style="transform: translate(420px, 180px);">
+                    <svg class="cursor-pointer" width="14" height="14" viewBox="0 0 14 14" style="width:14px; height:14px; display:block;"><polygon points="0 0, 14 6, 6 8, 4 14" /></svg>
+                    <span class="cursor-label">MARKUS</span>
+                  </div>
+                  <div class="live-cursor cursor-bob" id="cursor-bob" style="transform: translate(280px, 290px);">
+                    <svg class="cursor-pointer" width="14" height="14" viewBox="0 0 14 14" style="width:14px; height:14px; display:block;"><polygon points="0 0, 14 6, 6 8, 4 14" /></svg>
+                    <span class="cursor-label">BOB</span>
+                  </div>
+
+                  <!-- 1. PANE: COMPANIES (Default Active Table View) -->
+                  <div class="crm-view-pane active" id="view-companies">
+                    <table class="notion-table">
+                      <thead>
+                        <tr>
+                          <th style="width: 28px;"><input type="checkbox" /></th>
+                          <th>Companies</th>
+                          <th>Url</th>
+                          <th>Created By</th>
+                          <th>Address</th>
+                          <th>Account Owner</th>
+                          <th>ICP</th>
+                        </tr>
+                      </thead>
+                      <tbody id="companies-table-body">
+                        <!-- Rendered by crm-simulator.js -->
+                      </tbody>
+                    </table>
+                    <div class="table-calc-footer">Calculate ▾</div>
+                  </div>
+
+                  <!-- 2. PANE: OPPORTUNITIES (Kanban Board) -->
+                  <div class="crm-view-pane" id="view-opportunities">
+                    <div class="kanban-board-container" id="kanban-board-wrapper">
+                      <!-- Rendered by crm-simulator.js -->
+                    </div>
+                  </div>
+
+                  <!-- 3. PANE: PEOPLE (Table View) -->
+                  <div class="crm-view-pane" id="view-people">
+                    <table class="notion-table">
+                      <thead>
+                        <tr>
+                          <th style="width: 28px;"><input type="checkbox" /></th>
+                          <th>Name</th>
+                          <th>Company</th>
+                          <th>Email</th>
+                          <th>Phone</th>
+                          <th>Job Title</th>
+                        </tr>
+                      </thead>
+                      <tbody id="people-table-body">
+                        <!-- Rendered by crm-simulator.js -->
+                      </tbody>
+                    </table>
+                    <div class="table-calc-footer">Calculate ▾</div>
+                  </div>
+
+                  <!-- 4. PANE: TASKS (1:1 from User Screenshot) -->
+                  <div class="crm-view-pane" id="view-tasks">
+                    <table class="notion-table">
+                      <thead>
+                        <tr>
+                          <th style="width: 28px;"><input type="checkbox" /></th>
+                          <th style="width: 320px;">
+                            <div style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+                              <div style="display: flex; align-items: center; gap: 6px;">
+                                <span>📅</span>
+                                <span>Titel</span>
+                              </div>
+                              <span style="font-size: 0.85rem; color: var(--ink-muted); font-weight: 400; cursor: pointer;">+</span>
+                            </div>
+                          </th>
+                          <th></th>
+                        </tr>
+                      </thead>
+                      <tbody id="tasks-table-body">
+                        <!-- Rendered by crm-simulator.js -->
+                      </tbody>
+                    </table>
+                    <div class="table-calc-footer">Calculate ▾</div>
+                  </div>
+
+                  <!-- 5. PANE: NOTES (1:1 from User Screenshot) -->
+                  <div class="crm-view-pane" id="view-notes">
+                    <table class="notion-table">
+                      <thead>
+                        <tr>
+                          <th style="width: 28px;"><input type="checkbox" /></th>
+                          <th style="width: 320px;">
+                            <div style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+                              <div style="display: flex; align-items: center; gap: 6px;">
+                                <span>📅</span>
+                                <span>Titel</span>
+                              </div>
+                              <span style="font-size: 0.85rem; color: var(--ink-muted); font-weight: 400; cursor: pointer;">+</span>
+                            </div>
+                          </th>
+                          <th></th>
+                        </tr>
+                      </thead>
+                      <tbody id="notes-table-body">
+                        <!-- Rendered by crm-simulator.js -->
+                      </tbody>
+                    </table>
+                    <div class="table-calc-footer">Calculate ▾</div>
+                  </div>
+
+                  <!-- 6. PANE: DASHBOARDS (1:1 from Screenshot 2) -->
+                  <div class="crm-view-pane" id="view-dashboards">
+                    <div style="padding: 20px; display: flex; flex-direction: column; gap: 16px;">
+                      <!-- Top Row: 3 KPI Cards + ARR Chart -->
+                      <div style="display: grid; grid-template-columns: 240px 1fr; gap: 16px;">
+                        <!-- 3 KPIs stacked -->
+                        <div style="display: flex; flex-direction: column; gap: 10px;">
+                          <div class="dash-card-item" style="background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 10px; padding: 14px 16px;">
+                            <div style="font-size: 0.75rem; color: var(--ink-muted); font-weight: 500;">Pipeline</div>
+                            <div style="display: flex; align-items: baseline; justify-content: space-between; margin-top: 4px;">
+                              <span class="kpi-num-val" style="font-size: 1.5rem; font-weight: 700; color: var(--ink-primary);">$12.9M</span>
+                              <span style="font-size: 0.75rem; color: #10B981; font-weight: 600;">↗ +8%</span>
+                            </div>
+                          </div>
+                          <div class="dash-card-item" style="background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 10px; padding: 14px 16px;">
+                            <div style="font-size: 0.75rem; color: var(--ink-muted); font-weight: 500;">Won this quarter</div>
+                            <div style="display: flex; align-items: baseline; justify-content: space-between; margin-top: 4px;">
+                              <span class="kpi-num-val" style="font-size: 1.5rem; font-weight: 700; color: var(--ink-primary);">$2.4M</span>
+                              <span style="font-size: 0.75rem; color: #10B981; font-weight: 600;">↗ +12%</span>
+                            </div>
+                          </div>
+                          <div class="dash-card-item" style="background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 10px; padding: 14px 16px;">
+                            <div style="font-size: 0.75rem; color: var(--ink-muted); font-weight: 500;">Win rate</div>
+                            <div style="display: flex; align-items: baseline; justify-content: space-between; margin-top: 4px;">
+                              <span class="kpi-num-val" style="font-size: 1.5rem; font-weight: 700; color: var(--ink-primary);">38%</span>
+                              <span style="font-size: 0.75rem; color: #EF4444; font-weight: 600;">↘ -3%</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <!-- ARR over time Line Chart -->
+                        <div class="dash-card-item" style="background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 10px; padding: 16px; display: flex; flex-direction: column;">
+                          <div style="font-size: 0.8rem; font-weight: 600; color: var(--ink-primary); margin-bottom: 8px;">ARR over time</div>
+                          <div style="flex: 1; min-height: 160px; display: flex; align-items: flex-end;">
+                            <svg viewBox="0 0 400 160" width="100%" height="100%" style="overflow: visible;">
+                              <defs>
+                                <linearGradient id="arrGradient" x1="0" y1="0" x2="0" y2="1">
+                                  <stop offset="0%" stop-color="#3154F5" stop-opacity="0.18"/>
+                                  <stop offset="100%" stop-color="#3154F5" stop-opacity="0.0"/>
+                                </linearGradient>
+                              </defs>
+                              <line x1="0" y1="40" x2="400" y2="40" stroke="#F1F5F9" stroke-dasharray="4"/>
+                              <line x1="0" y1="80" x2="400" y2="80" stroke="#F1F5F9" stroke-dasharray="4"/>
+                              <line x1="0" y1="120" x2="400" y2="120" stroke="#F1F5F9" stroke-dasharray="4"/>
+                              <path id="arr-area-svg" d="M 0 130 Q 70 100, 140 108 T 260 85 T 400 20 L 400 160 L 0 160 Z" fill="url(#arrGradient)"/>
+                              <path id="arr-line-svg" d="M 0 130 Q 70 100, 140 108 T 260 85 T 400 20" fill="none" stroke="#3154F5" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Bottom Row: Deals by stage + By Industry -->
+                      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div class="dash-card-item" style="background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 10px; padding: 16px;">
+                          <div style="font-size: 0.8rem; font-weight: 600; color: var(--ink-primary); margin-bottom: 12px;">Deals by stage</div>
+                          <div style="display: flex; justify-content: space-around; align-items: flex-end; height: 100px; padding-top: 10px; border-bottom: 1px solid var(--border-light);">
+                            <div style="text-align: center;"><div class="dash-stage-bar" style="width: 28px; height: 40px; background: #93C5FD; border-radius: 4px 4px 0 0; margin: 0 auto;"></div><span style="font-size: 0.68rem; color: var(--ink-muted);">New</span></div>
+                            <div style="text-align: center;"><div class="dash-stage-bar" style="width: 28px; height: 65px; background: #60A5FA; border-radius: 4px 4px 0 0; margin: 0 auto;"></div><span style="font-size: 0.68rem; color: var(--ink-muted);">Screening</span></div>
+                            <div style="text-align: center;"><div class="dash-stage-bar" style="width: 28px; height: 85px; background: #3B82F6; border-radius: 4px 4px 0 0; margin: 0 auto;"></div><span style="font-size: 0.68rem; color: var(--ink-muted);">Meeting</span></div>
+                            <div style="text-align: center;"><div class="dash-stage-bar" style="width: 28px; height: 50px; background: #2563EB; border-radius: 4px 4px 0 0; margin: 0 auto;"></div><span style="font-size: 0.68rem; color: var(--ink-muted);">Proposal</span></div>
+                            <div style="text-align: center;"><div class="dash-stage-bar" style="width: 28px; height: 75px; background: #1D4ED8; border-radius: 4px 4px 0 0; margin: 0 auto;"></div><span style="font-size: 0.68rem; color: var(--ink-muted);">Customer</span></div>
+                          </div>
+                        </div>
+
+                        <div class="dash-card-item" style="background: #FFFFFF; border: 1px solid var(--border-light); border-radius: 10px; padding: 16px; display: flex; align-items: center; justify-content: space-around;">
+                          <div style="position: relative; width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
+                            <svg id="donut-svg" viewBox="0 0 36 36" width="100" height="100">
+                              <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#E2E8F0" stroke-width="3.8"/>
+                              <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 11.25 27.17" fill="none" stroke="#3154F5" stroke-width="3.8" stroke-dasharray="45, 100"/>
+                              <path d="M29.25 29.25 a 15.9155 15.9155 0 0 1 -22.5 0" fill="none" stroke="#10B981" stroke-width="3.8" stroke-dasharray="30, 100"/>
+                              <path d="M6.75 29.25 a 15.9155 15.9155 0 0 1 11.25 -27.17" fill="none" stroke="#F59E0B" stroke-width="3.8" stroke-dasharray="25, 100"/>
+                            </svg>
+                            <div style="position: absolute; text-align: center;">
+                              <div class="kpi-num-val" style="font-size: 1.1rem; font-weight: 700; color: var(--ink-primary);">24</div>
+                              <div style="font-size: 0.65rem; color: var(--ink-muted);">deals</div>
+                            </div>
+                          </div>
+                          <div style="display: flex; flex-direction: column; gap: 6px; font-size: 0.74rem;">
+                            <div style="display: flex; align-items: center; gap: 6px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: #3154F5;"></span><span>AI (45%)</span></div>
+                            <div style="display: flex; align-items: center; gap: 6px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: #10B981;"></span><span>Fintech (30%)</span></div>
+                            <div style="display: flex; align-items: center; gap: 6px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: #F59E0B;"></span><span>SaaS (25%)</span></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 7. PANE: WORKFLOWS (1:1 from User Screenshot) -->
+                  <div class="crm-view-pane" id="view-workflows">
+                    <div class="workflow-canvas-container">
+                      <!-- Active Status Pill -->
+                      <div class="wf-status-active">Active</div>
+
+                      <div class="workflow-canvas-inner">
+                        <!-- Connecting SVG Curves & Lines (100% Exact Pixel Coordinate Connection) -->
+                        <svg class="wf-connections-svg" width="680" height="500" viewBox="0 0 680 500">
+                          <!-- S-Curve: Trigger bottom (160, 86) to Action 1 top (400, 140) -->
+                          <path d="M 160 86 C 160 122, 400 104, 400 140" fill="none" stroke="#D1D5DB" stroke-width="1.8"/>
+                          <!-- Line 2: Action 1 bottom (400, 186) to Action 2 top (400, 240) -->
+                          <line x1="400" y1="186" x2="400" y2="240" stroke="#D1D5DB" stroke-width="1.8"/>
+                          <!-- Line 3: Action 2 bottom (400, 286) to Action 3 top (400, 340) -->
+                          <line x1="400" y1="286" x2="400" y2="340" stroke="#D1D5DB" stroke-width="1.8"/>
+
+                          <!-- Precision Connector Dots centered exactly on every port -->
+                          <circle cx="160" cy="86" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+                          <circle cx="400" cy="140" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+                          <circle cx="400" cy="186" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+                          <circle cx="400" cy="240" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+                          <circle cx="400" cy="286" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+                          <circle cx="400" cy="340" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+                          <circle cx="400" cy="386" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+                        </svg>
+
+                        <!-- Node 1: Trigger (Top-Left) -->
+                        <div class="wf-node-card" style="left: 40px; top: 40px; width: 240px; height: 46px;">
+                          <div class="wf-node-icon wf-icon-trigger">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                              <line x1="12" y1="2" x2="12" y2="6"></line>
+                              <line x1="12" y1="18" x2="12" y2="22"></line>
+                              <line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line>
+                              <line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line>
+                              <line x1="2" y1="12" x2="6" y2="12"></line>
+                              <line x1="18" y1="12" x2="22" y2="12"></line>
+                              <line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line>
+                              <line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line>
+                            </svg>
+                          </div>
+                          <div class="wf-node-content">
+                            <span class="wf-node-type-label">Trigger</span>
+                            <span class="wf-node-title">Record is created or updat...</span>
+                          </div>
+                        </div>
+
+                        <!-- Node 2: Action - Is this a personal email? -->
+                        <div class="wf-node-card" style="left: 280px; top: 140px; width: 240px; height: 46px;">
+                          <div class="wf-node-icon wf-icon-code">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                              <polyline points="16 18 22 12 16 6"></polyline>
+                              <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                          </div>
+                          <div class="wf-node-content">
+                            <span class="wf-node-type-label">Action</span>
+                            <span class="wf-node-title">Is this a personal email?</span>
+                          </div>
+                        </div>
+
+                        <!-- Node 3: Action - If business email -->
+                        <div class="wf-node-card" style="left: 300px; top: 240px; width: 200px; height: 46px;">
+                          <div class="wf-node-icon wf-icon-filter">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                              <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                            </svg>
+                          </div>
+                          <div class="wf-node-content">
+                            <span class="wf-node-type-label">Action</span>
+                            <span class="wf-node-title">If business email</span>
+                          </div>
+                        </div>
+
+                        <!-- Node 4: Action - Extract domain from email -->
+                        <div class="wf-node-card" style="left: 280px; top: 340px; width: 240px; height: 46px;">
+                          <div class="wf-node-icon wf-icon-code">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                              <polyline points="16 18 22 12 16 6"></polyline>
+                              <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                          </div>
+                          <div class="wf-node-content">
+                            <span class="wf-node-type-label">Action</span>
+                            <span class="wf-node-title">Extract domain from em...</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. SOCIAL PROOF & COMPLIANCE BAR
+         ========================================================================= -->
+    <section class="social-proof-section">
+      <div class="container">
+        <div class="social-proof-grid">
+          <div class="proof-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            <span>Hetzner EU-Hosting</span>
+            <span class="ping-indicator"><span class="latency-dot"></span></span>
+            <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-muted);">14ms</span>
+          </div>
+
+          <div class="proof-divider"></div>
+
+          <div class="proof-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span>WKO zertifiziert</span>
+          </div>
+
+          <div class="proof-divider"></div>
+
+          <div class="proof-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+            <span>KMU.DIGITAL gefördert (bis 50%)</span>
+          </div>
+
+          <div class="proof-divider"></div>
+
+          <div class="proof-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            <span>Human-in-the-Loop AI & DSGVO</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. PROBLEM VS. LÖSUNG (Vorher / Nachher Grid - 1:1 Image Reference)
+         ========================================================================= -->
+    <section class="section section-muted" id="loesung">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-bar"></span>
+            <span>The Problem</span>
+          </div>
+          <h2 class="heading-section serif">
+            E-Mail-Pingpong kostet dich Verkäufe. Jeden Tag.
+          </h2>
+          <p class="text-lead">
+            Ein typischer KMU-Vertrieb verliert bis zu 30% seiner Anfragen in einem überfüllten Posteingang. Wir tauschen das Chaos gegen ein System, das mitdenkt.
+          </p>
+        </div>
+
+        <div class="comparison-grid reveal-on-scroll">
+          <!-- Card 1: VORHER (Das tägliche Chaos) -->
+          <div class="comparison-card-vorher">
+            <div class="card-category-vorher">VORHER</div>
+            <h3 class="card-title-vorher">Das tägliche Chaos</h3>
+            
+            <ul class="comparison-list-vorher">
+              <li class="item-vorher">
+                <span class="item-icon-vorher">!</span>
+                <span>E-Mail-Posteingang voll mit unbeantworteten Kundenanfragen.</span>
+              </li>
+              <li class="item-vorher">
+                <span class="item-icon-vorher">!</span>
+                <span>Kundendaten verstreut über Excel-Tabellen und Notizzettel.</span>
+              </li>
+              <li class="item-vorher">
+                <span class="item-icon-vorher">!</span>
+                <span>Keine Ahnung, wer wann welches Angebot nachgefasst hat.</span>
+              </li>
+              <li class="item-vorher">
+                <span class="item-icon-vorher">!</span>
+                <span>Manuelle Angebote kosten 45 Min. pro Stück.</span>
+              </li>
+            </ul>
+
+            <!-- Ruled Notebook Lined Paper Background -->
+            <div class="ruled-paper-pattern"></div>
+          </div>
+
+          <!-- Card 2: NACHHER (Dein neues KI-CRM) -->
+          <div class="comparison-card-nachher">
+            <div class="card-category-nachher">NACHHER</div>
+            <h3 class="card-title-nachher">Dein neues KI-CRM</h3>
+
+            <ul class="comparison-list-nachher">
+              <li class="item-nachher">
+                <span class="item-icon-nachher">✓</span>
+                <span><strong>Auto-Parsing:</strong> E-Mails werden automatisch in Deals & Kontakte verwandelt.</span>
+              </li>
+              <li class="item-nachher">
+                <span class="item-icon-nachher">✓</span>
+                <span><strong>Zentrale Historie:</strong> Alle Daten an einem Ort, einsehbar für das ganze Team.</span>
+              </li>
+              <li class="item-nachher">
+                <span class="item-icon-nachher">✓</span>
+                <span><strong>Smarte Entwürfe:</strong> Die KI bereitet die Antwort vor – du klickst nur noch auf Senden.</span>
+              </li>
+              <li class="item-nachher">
+                <span class="item-icon-nachher">✓</span>
+                <span><strong>Echtzeit-Pipeline:</strong> Jeder Deal sichtbar, jeder Follow-up automatisch.</span>
+              </li>
+            </ul>
+
+            <!-- Subtle Wave Watermark Illustration -->
+            <svg class="nachher-wave-watermark" viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0 80 Q 50 40, 100 80 T 200 80" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" fill="none" />
+              <path d="M0 90 Q 50 50, 100 90 T 200 90" stroke="rgba(49,84,245,0.4)" stroke-width="1.5" fill="none" />
+              <path d="M0 100 Q 50 60, 100 100 T 200 100" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" fill="none" />
+              <path d="M0 110 Q 50 70, 100 110 T 200 110" stroke="rgba(49,84,245,0.3)" stroke-width="1.5" fill="none" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. BENTO-GRID: CORE FEATURES (Twenty-Stil mit 3D Scanlines)
+         ========================================================================= -->
+    <section class="section section-white" id="features">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-bar"></span>
+            <span>Three pillars</span>
+          </div>
+          <h2 class="heading-section serif">
+            High-Speed KI-Workflows ohne Kontrollverlust.
+          </h2>
+          <p class="text-lead">
+            Gebaut auf dem modernen Open-Source-Fundament von Twenty – angepasst an deine genauen Prozesse.
+          </p>
+        </div>
+
+        <div class="bento-grid-3">
+          <!-- Kachel 1: E-Mail zu Deal in Sekunden -->
+          <div class="twenty-tab-card reveal-on-scroll">
+            <div class="twenty-tab-card-inner">
+              <h3 class="tab-card-title">E-Mail zu Deal in Sekunden</h3>
+              <div class="tab-card-divider-dashed"></div>
+              
+              <div class="bento-scanline-canvas-box" id="canvas-lightning">
+                <!-- Three.js 3D Scanline Lightning Mesh -->
+              </div>
+              
+              <div class="tab-card-divider-dashed"></div>
+              <p class="tab-card-description">
+                Der KI-Agent erkennt Kundenanfragen im Posteingang, legt Ansprechpartner automatisiert an und erstellt direkt eine qualifizierte Verkaufschance in der richtigen Stufe.
+              </p>
+              
+              <div class="tab-card-footer">
+                <div class="tab-card-meta">
+                  <span>MCP Automation</span>
+                  <span class="tab-meta-pipe">|</span>
+                  <span>Parser-Engine</span>
+                </div>
+                <div class="tab-card-arrow-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kachel 2: Volle Kontrolle durch Human-in-the-Loop -->
+          <div class="twenty-tab-card reveal-on-scroll">
+            <div class="twenty-tab-card-inner">
+              <h3 class="tab-card-title">Volle Kontrolle & Freigabe</h3>
+              <div class="tab-card-divider-dashed"></div>
+              
+              <div class="bento-scanline-canvas-box" id="canvas-padlock">
+                <!-- Three.js 3D Scanline Padlock Mesh -->
+              </div>
+              
+              <div class="tab-card-divider-dashed"></div>
+              <p class="tab-card-description">
+                Kein Risiko bei KI-Antworten: Die KI schreibt nichts ungefragt an Kunden. Sie erstellt präzise Entwürfe für Angebote und Antworten – du behältst die finale Freigabekontrolle.
+              </p>
+              
+              <div class="tab-card-footer">
+                <div class="tab-card-meta">
+                  <span>Human-in-the-Loop</span>
+                  <span class="tab-meta-pipe">|</span>
+                  <span>Freigabe-Workflow</span>
+                </div>
+                <div class="tab-card-arrow-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kachel 3: Deine Daten bleiben in der EU -->
+          <div class="twenty-tab-card reveal-on-scroll">
+            <div class="twenty-tab-card-inner">
+              <h3 class="tab-card-title">Deine Daten bleiben in der EU</h3>
+              <div class="tab-card-divider-dashed"></div>
+              
+              <div class="bento-scanline-canvas-box" id="canvas-monolith">
+                <!-- Three.js 3D Scanline Diamond Mesh -->
+              </div>
+              
+              <div class="tab-card-divider-dashed"></div>
+              <p class="tab-card-description">
+                Souverän & 100% DSGVO-konform gehostet auf isolierten Servern in Deutschland und Österreich. Volle Datenhoheit ohne intransparente US-Cloud-Abflüsse.
+              </p>
+              
+              <div class="tab-card-footer">
+                <div class="tab-card-meta">
+                  <span>Frankfurt / Wien</span>
+                  <span class="tab-meta-pipe">|</span>
+                  <span>DSGVO Konform</span>
+                </div>
+                <div class="tab-card-arrow-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. DER ÖSTERREICH-VORTEIL: KMU.DIGITAL FÖRDER-BANNER (1:1 from User Image 1)
+         ========================================================================= -->
+    <section class="section" id="foerderung" style="padding: 70px 0;">
+      <div class="container">
+        <div class="kmu-banner-card-light reveal-on-scroll">
+          <div class="kmu-banner-light-inner">
+            <div class="kmu-banner-light-content">
+              <div class="kmu-light-eyebrow">
+                <span class="kmu-pill-badge">AT Österreich-Vorteil</span>
+                <span class="kmu-eyebrow-dash">—</span>
+                <span class="kmu-eyebrow-label">Förderung</span>
+              </div>
+              <h2 class="kmu-light-heading serif">
+                Bis zu 50 % staatliche<br>Förderung nutzen
+              </h2>
+              <p class="kmu-light-desc">
+                Als österreichisches Unternehmen profitierst du von den Förderprogrammen <strong>KMU.DIGITAL</strong> und <strong>KMU.DIGITAL & GREEN</strong>. Wir unterstützen dich von der Potenzialanalyse bis zum Förderantrag beim AWS Fördermanager.
+              </p>
+            </div>
+
+            <div class="kmu-calc-card-white">
+              <div class="kmu-calc-subheading">
+                BEISPIELRECHNUNG
+              </div>
+              <div class="kmu-calc-row">
+                <span class="kmu-calc-label">Einrichtungskosten</span>
+                <span class="kmu-calc-val">€ 3.000,–</span>
+              </div>
+              <div class="kmu-calc-row kmu-calc-row-discount">
+                <span class="kmu-calc-label">Förderung KMU.DIGITAL</span>
+                <span class="kmu-calc-val kmu-val-green">– € 1.500,–</span>
+              </div>
+              <div class="kmu-calc-dashed-divider"></div>
+              <div class="kmu-calc-result-row">
+                <span class="kmu-calc-result-label">Dein Eigenanteil</span>
+                <span class="kmu-calc-result-val serif">€ 1.500,–</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. TRANSPARENTE PREISE (1:1 from User Screenshot)
+         ========================================================================= -->
+    <section class="section section-white pricing-section-container" id="preise">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-bar"></span>
+            <span>Transparente Preise</span>
+          </div>
+          <h2 class="heading-section serif">
+            Zwei Wege. Null Überraschungen.
+          </h2>
+          <p class="text-lead">
+            Wähle den Einstieg, der zu deinem Team passt. Fördermöglichkeiten ziehen wir direkt in der Kalkulation ab.
+          </p>
+        </div>
+
+        <div class="pricing-grid-2col">
+          <!-- Card 1: Starter-Setup (Light) -->
+          <div class="pricing-card-light reveal-on-scroll">
+            <div>
+              <div class="pricing-plan-name">Starter-Setup</div>
+              <div class="pricing-price-row">
+                <span class="pricing-price-val serif">€ 1.950</span>
+                <span class="pricing-price-period">einmalig</span>
+              </div>
+              <div class="pricing-tagline">Einmalige Einrichtung & Schulung</div>
+
+              <ul class="pricing-items-list">
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>Installation Twenty CRM (EU Server)</span>
+                </li>
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>Einrichten von 1 Pipeline & E-Mail-Parser</span>
+                </li>
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>2h Hands-on Praxis-Workshop</span>
+                </li>
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>Förderhilfe (KMU.DIGITAL)</span>
+                </li>
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>Loom-Videobibliothek für den Alltag</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="pricing-card-note">
+                Ideal für KMU mit 2–10 Mitarbeitenden, die ihren Vertrieb jetzt digitalisieren wollen.
+              </div>
+              <button class="btn-pricing-outline trigger-booking">
+                Starter wählen →
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 2: Full Managed Retainer (Dark with BELIEBT) -->
+          <div class="pricing-card-dark reveal-on-scroll">
+            <span class="badge-beliebt">BELIEBT</span>
+            <div>
+              <div class="pricing-plan-name">Full Managed Retainer</div>
+              <div class="pricing-price-row">
+                <span class="pricing-price-val serif">€ 149</span>
+                <span class="pricing-price-period">/ Monat</span>
+              </div>
+              <div class="pricing-tagline">Laufender Betrieb & KI-Garantie</div>
+
+              <ul class="pricing-items-list">
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>Managed EU-Cloud-Hosting & Backups</span>
+                </li>
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>Inklusiv-Token für KI-Workflows</span>
+                </li>
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>LiteLLM Kosten-Protection</span>
+                </li>
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>System-Updates & L2 Support</span>
+                </li>
+                <li class="pricing-item-row">
+                  <span class="pricing-check-icon">✓</span>
+                  <span>Quartals-Review & Optimierung</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="pricing-card-note">
+                Für Teams, die sich nie wieder um Hosting, Updates oder KI-Kosten kümmern wollen.
+              </div>
+              <button class="btn-pricing-solid trigger-booking">
+                Retainer starten →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. IN 3 SCHRITTEN ZUM FERTIGEN CRM (1:1 from User Screenshot)
+         ========================================================================= -->
+    <section class="section section-muted" id="prozess">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-bar"></span>
+            <span>In 3 Schritten</span>
+          </div>
+          <h2 class="heading-section serif">
+            In 3 Schritten zum fertigen CRM.
+          </h2>
+          <p class="text-lead">
+            Kein monatelanges IT-Projekt. In wenigen Tagen produktiv im Alltag.
+          </p>
+        </div>
+
+        <div class="process-grid-3">
+          <!-- Step 1 Card (1:1 from Screenshot) -->
+          <div class="step-card-modern reveal-on-scroll">
+            <div>
+              <div class="step-label-serif">Step 01</div>
+              <h3 class="step-card-title">Unverbindlicher Quick-Check</h3>
+              <p class="step-card-desc">
+                15 Minuten, kostenlos. Wir prüfen deine aktuellen E-Mail- und Vertriebsabläufe und zeigen dir den KI-Workflow live an einem Beispiel.
+              </p>
+            </div>
+            <div>
+              <div class="step-time-pill">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>15 Min · Kostenlos</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 Card (1:1 from Screenshot) -->
+          <div class="step-card-modern reveal-on-scroll">
+            <div>
+              <div class="step-label-serif">Step 02</div>
+              <h3 class="step-card-title">Setup & Feinschliff</h3>
+              <p class="step-card-desc">
+                Wir setzen deine isolierte Twenty-Instanz auf, richten den MCP-Parser ein und testen die Automatisierung mit deinen echten Daten.
+              </p>
+            </div>
+            <div>
+              <div class="step-time-pill">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Innerhalb von 10 Tagen</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3 Card (1:1 from Screenshot) -->
+          <div class="step-card-modern reveal-on-scroll">
+            <div>
+              <div class="step-label-serif">Step 03</div>
+              <h3 class="step-card-title">Workshop & Go-Live</h3>
+              <p class="step-card-desc">
+                Wir schulen dein Team direkt am System und übergeben dir deine Loom-Videobibliothek für den Alltag. Du gehst live – mit voller Sicherheit.
+              </p>
+            </div>
+            <div>
+              <div class="step-time-pill">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>2 Stunden</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         9. FINALE CALL-TO-ACTION (1:1 from User Screenshot)
+         ========================================================================= -->
+    <section class="final-cta-section-dark">
+      <div class="container">
+        <div class="cta-grid-dark reveal-on-scroll">
+          <!-- Left Column: Content -->
+          <div>
+            <div class="cta-eyebrow-dark">
+              <span class="cta-eyebrow-bar"></span>
+              <span>Letzter Schritt</span>
+            </div>
+            <h2 class="cta-headline-dark serif">
+              Bereit, dein Vertriebs-Chaos<br />
+              zu <span class="highlight-italic-blue">beenden?</span>
+            </h2>
+            <p class="cta-desc-dark">
+              Sichere dir jetzt einen Termin für eine 15-minütige Live-Demo und erfahre, wie viel Förderung für dein Unternehmen möglich ist. Unverbindlich, kostenlos, ohne Sales-Pitch.
+            </p>
+            <div class="cta-btn-group">
+              <button class="btn-cta-white trigger-booking" id="btn-bottom-cta">
+                Jetzt Erstgespräch buchen →
+              </button>
+              <button class="btn-cta-dark-outline trigger-booking">
+                Vorher Demo-Video ansehen
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Appointment Specs Box -->
+          <div>
+            <div class="appointment-specs-card">
+              <div class="specs-header">IN DEINEM TERMIN</div>
+              <div class="specs-row">
+                <span class="specs-label">Dauer</span>
+                <span class="specs-value">15 Minuten</span>
+              </div>
+              <div class="specs-row">
+                <span class="specs-label">Format</span>
+                <span class="specs-value">Google Meet / Zoom</span>
+              </div>
+              <div class="specs-row">
+                <span class="specs-label">Kosten</span>
+                <span class="specs-value">Kostenlos</span>
+              </div>
+              <div class="specs-row">
+                <span class="specs-label">Verpflichtung</span>
+                <span class="specs-value">Keine</span>
+              </div>
+              <div class="specs-row specs-row-last">
+                <span class="specs-label">Ergebnis</span>
+                <span class="specs-value">Konkreter Setup-Plan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       10. FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; padding-bottom: 32px;">
+        <div class="brand-logo">
+          <div class="brand-glyph">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <div class="brand-name">
+            <span>Impact Agency</span>
+            <span class="agency-tag">CRM</span>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 24px; font-size: 0.88rem;">
+          <a href="#loesung" class="nav-link">Lösung</a>
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#foerderung" class="nav-link">Förderung</a>
+          <a href="#preise" class="nav-link">Preise</a>
+          <a href="#prozess" class="nav-link">Ablauf</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 Impact Agency. Alle Rechte vorbehalten.
+        </div>
+        <div style="display: flex; gap: 16px; font-size: 0.82rem;">
+          <a href="impressum.html" style="color: var(--ink-muted); text-decoration: none;">Impressum</a>
+          <span>•</span>
+          <a href="datenschutz.html" style="color: var(--ink-muted); text-decoration: none;">Datenschutz</a>
+          <span>•</span>
+          <a href="agb.html" style="color: var(--ink-muted); text-decoration: none;">AGB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       11. INTERACTIVE BOOKING MODAL
+       ========================================================================= -->
+  <div class="modal-overlay" id="booking-modal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <div style="width: 28px; height: 28px; background: var(--twenty-blue-light); border-radius: var(--radius-xs); display: flex; align-items: center; justify-content: center; color: var(--twenty-blue);">
+            ⚡
+          </div>
+          <div>
+            <h4 style="font-size: 1.05rem; font-weight: 600;">15-Minuten Quick-Check buchen</h4>
+            <div style="font-size: 0.74rem; color: var(--ink-muted);">Kostenlos & unverbindlich via Google Meet</div>
+          </div>
+        </div>
+        <button class="modal-close" id="modal-close-btn" aria-label="Schließen">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-step-content">
+        <form id="booking-form">
+          <div class="form-group">
+            <label class="form-label" for="booking-name">Dein Name / Ansprechpartner</label>
+            <input type="text" id="booking-name" class="form-input" placeholder="z. B. Mag. Stefan Weber" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-email">Geschäftliche E-Mail-Adresse</label>
+            <input type="email" id="booking-email" class="form-input" placeholder="name@unternehmen.at" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-company">Unternehmen & Teamgröße</label>
+            <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 10px;">
+              <input type="text" id="booking-company" class="form-input" placeholder="Unternehmensname" required />
+              <select class="form-select" id="booking-team">
+                <option value="1-5">1–5 Mitarbeiter</option>
+                <option value="6-20" selected>6–20 Mitarbeiter</option>
+                <option value="21-50">21–50 Mitarbeiter</option>
+                <option value="50+">50+ Mitarbeiter</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-date">Wunschzeitraum für Live-Demo</label>
+            <select class="form-select" id="booking-date">
+              <option value="next-days">Innerhalb der nächsten 48 Stunden</option>
+              <option value="this-week">Diese Woche (Nachmittags)</option>
+              <option value="next-week">Nächste Woche</option>
+            </select>
+          </div>
+
+          <div style="background: #FAFAF9; border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 12px 14px; margin-bottom: 20px; font-size: 0.78rem; color: var(--ink-secondary);">
+            🇦🇹 <strong>KMU.DIGITAL Check inklusive:</strong> Wir prüfen vor dem Gespräch vorab dein Förderpotenzial für bis zu 50% Zuschuss.
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-notched" style="width: 100%;">
+            Termin & Förder-Check anfordern →
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/three-scanlines.js?v=13"></script>
+  <script src="js/crm-simulator.js?v=13"></script>
+  <script src="js/hitl-switch.js?v=13"></script>
+  <script src="js/booking-modal.js?v=13"></script>
+  <script src="js/main.js?v=13"></script>
+</body>
+</html>

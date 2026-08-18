@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impressum · Impact Agency</title>
+  <meta name="description" content="Impressum und rechtliche Angaben der Impact Agency gemäß § 5 ECG / § 25 MedienG." />
+
+  <!-- Google Fonts: Instrument Serif, JetBrains Mono & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+
+  <style>
+    /* ── Legal Page Specific Styles ── */
+    .legal-container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 120px 24px 80px;
+      font-family: 'Inter', sans-serif;
+      color: #1a1a1a;
+      line-height: 1.75;
+    }
+
+    .legal-container h1 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.6rem;
+      font-weight: 400;
+      color: #111;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .legal-subtitle {
+      font-size: 1rem;
+      color: #6b7280;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .legal-container h2 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #111;
+      margin-top: 48px;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .legal-container h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .legal-container p {
+      font-size: 0.95rem;
+      color: #374151;
+      margin-bottom: 12px;
+    }
+
+    .legal-container a {
+      color: #3154F5;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .legal-container a:hover {
+      border-bottom-color: #3154F5;
+    }
+
+    .legal-info-grid {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 6px 24px;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .legal-info-grid dt {
+      color: #6b7280;
+      font-weight: 500;
+      padding: 4px 0;
+    }
+
+    .legal-info-grid dd {
+      color: #374151;
+      margin: 0;
+      padding: 4px 0;
+    }
+
+    .placeholder {
+      background: #FEF3C7;
+      color: #92400E;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .legal-divider {
+      border: none;
+      border-top: 1px solid #e5e7eb;
+      margin: 48px 0;
+    }
+
+    /* ── Simplified Footer for Legal Pages ── */
+    .legal-page-footer {
+      border-top: 1px solid #e5e7eb;
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .legal-page-footer a {
+      color: #6b7280;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .legal-page-footer a:hover {
+      color: #3154F5;
+    }
+
+    .legal-footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .legal-footer-links span {
+      color: #d1d5db;
+    }
+
+    @media (max-width: 640px) {
+      .legal-container {
+        padding: 100px 18px 60px;
+      }
+
+      .legal-container h1 {
+        font-size: 2rem;
+      }
+
+      .legal-info-grid {
+        grid-template-columns: 1fr;
+        gap: 2px 0;
+      }
+
+      .legal-info-grid dt {
+        padding-bottom: 0;
+        font-size: 0.85rem;
+      }
+
+      .legal-info-grid dd {
+        padding-top: 0;
+        padding-bottom: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       HEADER (Simplified – Brand Logo Only)
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-glyph">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+        </div>
+        <div class="brand-name">
+          <span>Impact Agency</span>
+          <span class="agency-tag">CRM</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       MAIN CONTENT – IMPRESSUM
+       ========================================================================= -->
+  <main>
+    <div class="legal-container">
+      <h1>Impressum</h1>
+      <p class="legal-subtitle">Angaben gemäß § 5 ECG / § 25 MedienG</p>
+
+      <!-- ── Firmendaten ── -->
+      <h2>Unternehmensangaben</h2>
+      <dl class="legal-info-grid">
+        <dt>Firmenwortlaut</dt>
+        <dd>Impact Agency</dd>
+
+        <dt>Unternehmensgegenstand</dt>
+        <dd>IT-Dienstleistungen, CRM-Implementierung</dd>
+
+        <dt>Sitz</dt>
+        <dd><span class="placeholder">[ADRESSE EINFÜGEN]</span>, Wien, Österreich</dd>
+
+        <dt>UID-Nr.</dt>
+        <dd><span class="placeholder">[ATU EINFÜGEN]</span></dd>
+
+        <dt>Firmenbuchnummer</dt>
+        <dd><span class="placeholder">[FN EINFÜGEN]</span></dd>
+
+        <dt>Firmenbuchgericht</dt>
+        <dd>Handelsgericht Wien</dd>
+
+        <dt>Geschäftsführer</dt>
+        <dd><span class="placeholder">[NAME EINFÜGEN]</span></dd>
+      </dl>
+
+      <!-- ── Kontakt ── -->
+      <h2>Kontakt</h2>
+      <dl class="legal-info-grid">
+        <dt>E-Mail</dt>
+        <dd><a href="mailto:kontakt@impact-agency.at">kontakt@impact-agency.at</a></dd>
+
+        <dt>Telefon</dt>
+        <dd><span class="placeholder">[TELEFONNUMMER EINFÜGEN]</span></dd>
+      </dl>
+
+      <!-- ── Kammer & Aufsicht ── -->
+      <h2>Kammerzugehörigkeit &amp; Aufsicht</h2>
+      <dl class="legal-info-grid">
+        <dt>Mitglied der</dt>
+        <dd>Wirtschaftskammer Österreich (WKÖ)</dd>
+
+        <dt>Aufsichtsbehörde</dt>
+        <dd>Magistratisches Bezirksamt des Sitzes</dd>
+
+        <dt>Anwendbare Vorschriften</dt>
+        <dd>Gewerbeordnung (GewO) — abrufbar unter <a href="https://www.ris.bka.gv.at" target="_blank" rel="noopener">ris.bka.gv.at</a></dd>
+
+        <dt>Berufsbezeichnung</dt>
+        <dd>IT-Dienstleister, verliehen in Österreich</dd>
+      </dl>
+
+      <hr class="legal-divider" />
+
+      <!-- ── Haftungsausschluss ── -->
+      <h2>Haftungsausschluss (Disclaimer)</h2>
+      <p>
+        Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs. 1 ECG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.
+      </p>
+      <p>
+        Nach §§ 8 bis 10 ECG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.
+      </p>
+
+      <!-- ── Haftung für Links ── -->
+      <h2>Haftung für Links</h2>
+      <p>
+        Unsere Website enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar.
+      </p>
+      <p>
+        Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
+      </p>
+
+      <!-- ── Urheberrecht ── -->
+      <h2>Urheberrecht</h2>
+      <p>
+        Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem österreichischen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechts bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet.
+      </p>
+      <p>
+        Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.
+      </p>
+
+      <hr class="legal-divider" />
+
+      <!-- ── Streitschlichtung ── -->
+      <h2>Streitschlichtung</h2>
+      <p>
+        Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
+        <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr/</a>
+      </p>
+      <p>
+        Unsere E-Mail-Adresse finden Sie oben im Impressum. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+      </p>
+    </div>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER (Simplified for Legal Pages)
+       ========================================================================= -->
+  <footer class="legal-page-footer">
+    <div>© 2026 Impact Agency. Alle Rechte vorbehalten.</div>
+    <div class="legal-footer-links">
+      <a href="datenschutz.html">Datenschutz</a>
+      <span>•</span>
+      <a href="agb.html">AGB</a>
+      <span>•</span>
+      <a href="index.html">Startseite</a>
+    </div>
+  </footer>
+
+</body>
+</html>
